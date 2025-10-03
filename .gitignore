@@ -1,0 +1,42 @@
+# Исполняемые файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Файлы сборки Go
+/bin/
+/build/
+
+# Файлы зависимостей
+/vendor/
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.iml
+
+# Файлы среды разработки JetBrains
+out/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Файлы конфигурации среды
+.env
+
+# Файлы Docker
+docker-compose.override.yml
+
+# Файлы миграций goose (если создаёте временные)
+*.sql~
+
+# Тестовые покрытие
+coverage.out
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
